@@ -4,6 +4,7 @@
 
 ## Quick Navigation
 
+* [
 * [Constructor](https://github.com/mgp25/Telegram-Bot-API/wiki#constructor)
 * [getMe](https://github.com/mgp25/Telegram-Bot-API/wiki#getme---test-your-bot)
 * [sendMessage](https://github.com/mgp25/Telegram-Bot-API/wiki#send-a-message)
