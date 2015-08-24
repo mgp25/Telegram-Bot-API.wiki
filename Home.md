@@ -100,8 +100,7 @@ $tg->getUserProfilePhotos($user_id);
 
 ### Get Updates
 
-Use this method to receive incoming updates using long polling ([wiki](Use this method to receive incoming updates using long polling (wiki). An Array of Update objects is returned.)). An Array of Update objects is returned.
-
+Use this method to receive incoming updates using long polling (Use this method to receive incoming updates using long polling (wiki)). An Array of Update objects is returned.
 - [getUpdates](https://core.telegram.org/bots/api#getupdates)
 
 ```php
