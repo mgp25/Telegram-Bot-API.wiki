@@ -1,0 +1,5 @@
+* [Home](https://github.com/mgp25/Telegram-Bot-API/wiki)
+* [Available types](https://github.com/mgp25/Telegram-Bot-API/wiki/Available-types)
+* [Available methods](https://github.com/mgp25/Telegram-Bot-API/wiki/Available-methods)
+* [Setup guide](https://github.com/mgp25/Telegram-Bot-API/wiki/Setup-guide)
+* [Updates log](https://github.com/mgp25/Telegram-Bot-API/wiki/Updates-log)
