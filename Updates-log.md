@@ -1,0 +1,22 @@
+###August 29, 2015
+
+- Added support for self-signed certificates: upload your _certificate_ using the certificate parameter in the [setWebhook](https://core.telegram.org/bots/api#setwebhook) method.
+- You can now make [new requests](https://core.telegram.org/bots/api#making-requests-when-getting-updates) when responding to webhook updates.
+
+###August 15, 2015
+
+- Added new type [Voice](https://core.telegram.org/bots/api#voice) and new method [sendVoice](https://core.telegram.org/bots/api#sendvoice) for sending voice messages.
+- Earlier [Audio](https://core.telegram.org/bots/api#audio) and [sendAudio](https://core.telegram.org/bots/api#sendaudio) should now be used for sending music files. Telegram clients will show such files in the in-app music player. If you were using [sendAudio](https://core.telegram.org/bots/api#sendaudio) for your bot to send voice messages, please use [sendVoice](https://core.telegram.org/bots/api#sendaudio) instead.
+- Added optional fields _performer_, title to the [Audio](https://core.telegram.org/bots/api#audio) object and [sendAudio](sendAudio) method.
+- Added optional field voice to the [Message](https://core.telegram.org/bots/api#message) object.
+
+###July 2015
+
+- The thumb field is now optional for [Video](https://core.telegram.org/bots/api#video), [Sticker](https://core.telegram.org/bots/api#sticker) and [Document](https://core.telegram.org/bots/api#document) objects
+- The API now supports both video and photo captions. The **caption** field has been removed from the [Video](https://core.telegram.org/bots/api#video) object and added to the Message object instead.
+- **caption** and **duration** optional fields have been added to the [sendVideo](https://core.telegram.org/bots/api#message) method.
+- Fixed typo: **user_id** in the Contact object is now correctly labeled as Integer, not String
+
+###June 24, 2015
+
+- The bot platform was [officially launched](https://telegram.org/blog/bot-revolution).
