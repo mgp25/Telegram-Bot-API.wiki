@@ -8,7 +8,7 @@
 | ------------- | ------------- | ------------- | ------------- |
 | ![legal](https://github.com/snowplow/snowplow/wiki/images/help.png)| ![setup](https://github.com/snowplow/snowplow/wiki/images/tools.png) | ![technical](https://github.com/snowplow/snowplow/wiki/images/database.png) | ![commit](https://github.com/snowplow/snowplow/wiki/images/users.png)
 |  [Telegram F.A.Q.](https://telegram.org/faq)  | [Dependencies](https://github.com/mgp25/Chat-API/wiki/WhatsAPI-Documentation#dependencies) | [Technical info.](https://core.telegram.org/bots/api) |[Updates log](https://github.com/mgp25/Telegram-Bot-API/wiki/Updates-log) |
-| Provides answers to basic questions about Telegram. | All the things you need to make Telegram Bot API working | Ttechnical documentation about Telegram Bot API. | Telegram Bot API updates
+| Provides answers to basic questions about Telegram. | All the things you need to make Telegram Bot API working | Technical documentation about Telegram Bot API. | Telegram Bot API updates
 
 * [How to get the token?](https://github.com/mgp25/Telegram-Bot-API/wiki#how-to-get-the-token)
 * [Constructor](https://github.com/mgp25/Telegram-Bot-API/wiki#constructor)
