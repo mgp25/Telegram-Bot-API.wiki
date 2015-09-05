@@ -109,6 +109,12 @@ If you'd like to make sure that the Webhook request comes from Telegram, we reco
 $tg->setWebhook($url);
 ```
 
+You can upload your public key certificate so that the root certificate in use can be checked.
+
+```php
+$tg->setWebhook($url, 'myCert.crt');
+```
+
 #### Get Updates from Webhook
 
 When you set your webhook URL, Telegram will start sending POST requests whenever there's any incoming message/update with your bot. 
