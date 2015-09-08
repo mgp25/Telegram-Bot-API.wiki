@@ -5,6 +5,11 @@
 * [sendMessage](#send-a-message)
 * [forwardMessage](#forward-a-message)
 * [sendPhoto](#send-a-photo)
+* [sendAudio](#send-an-audio)
+* [sendDocument](#send-a-document)
+* [sendSticker](#send-a-sticker)
+* [sendVideo](#send-a-video)
+* [sendVoice](#send-voice)
 * [sendChatAction](#send-a-chat-action)
 * [getUserProfilePhotos](#get-user-profile-photos)
 * [getUpdates](#getupdates)
@@ -60,6 +65,58 @@ Supported image types: jpg, jpeg, png, gif, bmp and tif
 
 ```php
 $tg->sendPhoto($chat_id, $image, $caption);
+```
+
+### Send an Audio
+
+Use this method to send audio files, if you want Telegram clients to display them in the music player. Your audio must be in the .mp3 format. On success, the sent Message is returned. Bots can currently send audio files of up to 50 MB in size, this limit may be changed in the future.
+
+For backward compatibility, when the fields title and performer are both empty and the mime-type of the file to be sent is not audio/mpeg, the file will be sent as a playable voice message. For this to work, the audio must be in an .ogg file encoded with OPUS. This behavior will be phased out in the future. For sending voice messages, use the **sendVoice** method instead.
+
+- [sendAudio](https://core.telegram.org/bots/api#sendaudio)
+
+```php
+$tg->sendAudio($chat_id, $audio)
+```
+
+### Send a document
+
+Use this method to send general files. On success, the sent Message is returned. Bots can currently send files of any type of up to 50 MB in size, this limit may be changed in the future.
+
+- [sendDocument](https://core.telegram.org/bots/api#senddocument)
+
+```php
+$tg->sendDocument($chat_id, $document);
+```
+
+### Send a sticker
+
+Use this method to send .webp stickers. On success, the sent Message is returned.
+
+- [sendSticker](https://core.telegram.org/bots/api#sendsticker)
+
+```php
+$tg->sendSticker($chat_id, $sticker);
+```
+
+### Send a video
+
+Use this method to send video files, Telegram clients support mp4 videos (other formats may be sent as Document). On success, the sent Message is returned. Bots can currently send video files of up to 50 MB in size, this limit may be changed in the future.
+
+- [sendVideo](https://core.telegram.org/bots/api#sendvideo)
+
+```php
+$tg->sendVideo($chat_id, $video);
+```
+
+### Send voice
+
+Use this method to send audio files, if you want Telegram clients to display the file as a playable voice message. For this to work, your audio must be in an .ogg file encoded with OPUS (other formats may be sent as Audio or Document). On success, the sent Message is returned. Bots can currently send voice messages of up to 50 MB in size, this limit may be changed in the future.
+
+- [sendVoice](https://core.telegram.org/bots/api#sendvoice)
+
+```php
+$tg->sendVoice($chat_id, $audio);
 ```
 
 ### Send a Chat Action
