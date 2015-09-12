@@ -45,6 +45,15 @@ Use this method to send text messages. On success, the sent Message is returned.
 ```php
 $tg->sendMessage($chat_id, $text);
 ```
+
+You can use Markdown in your message too:
+
+```php
+$tg->sendMessage($chat_id, $text, 'Markdown');
+```
+
+More info. about [_Markdown support_](https://core.telegram.org/bots/api#using-markdown)
+
 ### Forward a Message
 
 Use this method to forward messages of any kind. On success, the sent Message is returned.
