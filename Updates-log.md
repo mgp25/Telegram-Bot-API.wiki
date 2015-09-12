@@ -1,3 +1,8 @@
+###September 7, 2015
+
+- You can now send [JSON requests](https://core.telegram.org/bots/api#making-requests) (please note that this doesn't work for file uploads: use multipart/form-data to upload files).
+- Added very basic [markdown support](https://core.telegram.org/bots/api#using-markdown). New field _parse_mode_ added to [sendMessage](https://core.telegram.org/bots/api#sendmessage). For the moment messages with markdown will be only displayed correctly in Telegram for Android. Other official apps will catch up soon. This will only work with messages from bots.
+
 ###August 29, 2015
 
 - Added support for self-signed certificates: upload your _certificate_ using the certificate parameter in the [setWebhook](https://core.telegram.org/bots/api#setwebhook) method.
