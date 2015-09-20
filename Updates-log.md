@@ -1,3 +1,8 @@
+###September 18, 2015
+
+- Bots can now download files and media sent by users.
+- Added [getFile](https://core.telegram.org/bots/api#getfile) and [File](https://core.telegram.org/bots/api#file).
+
 ###September 7, 2015
 
 - You can now send [JSON requests](https://core.telegram.org/bots/api#making-requests) (please note that this doesn't work for file uploads: use multipart/form-data to upload files).
