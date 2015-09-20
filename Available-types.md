@@ -16,6 +16,7 @@ All types used in the Bot API responses are represented as JSON-objects.
 *   [Update](#update)
 *   [InputFile](#inputfile)
 *   [UserProfilePhotos](#userprofilephotos)
+*   [File](#file)
 *   [ReplyKeyboardMarkup](#replykeyboardmarkup)
 *   [ReplyKeyboardHide](#replykeyboardhide)
 *   [ForceReply](#forcereply)
@@ -961,6 +962,60 @@ This object represent a user's profile pictures.
 <td>Array of Array of <a href="#photosize">PhotoSize</a></td>
 
 <td>Requested profile pictures (in up to 4 sizes each)</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+#### [](#file)File
+
+This object represents a file ready to be downloaded. The file can be downloaded via the link `https://api.telegram.org/file/bot<token>/<file_path>`. It is guaranteed that the link will be valid for at least 1 hour. When the link expires, a new one can be requested by calling [getFile](#getfile).
+
+> Maximum file size to download is 200MB
+
+<table class="table">
+
+<tbody>
+
+<tr>
+
+<td><b>Field</b></td>
+
+<td><b>Type</b></td>
+
+<td><b>Description</b></td>
+
+</tr>
+
+<tr>
+
+<td>file_id</td>
+
+<td>String</td>
+
+<td>Unique identifier for this file</td>
+
+</tr>
+
+<tr>
+
+<td>file_size</td>
+
+<td>Integer</td>
+
+<td><i>Optional</i>. File size, if known</td>
+
+</tr>
+
+<tr>
+
+<td>file_path</td>
+
+<td>String</td>
+
+<td><i>Optional</i>. File path. Use `https://api.telegram.org/file/bot<token>/<file_path>` to get the file.</td>
 
 </tr>
 
