@@ -1,3 +1,10 @@
+###October 8, 2015
+
+- Added initial channel support for bots (no Telegram clients support this at the moment, please wait for updates):
+- The Chat field in the [Message](https://core.telegram.org/bots/api#message) is now of the new type [Chat](https://core.telegram.org/bots/api#chat).
+- You can now pass a channel username (in the format **@channelusername**) in the place of _chat_id_ in all methods (and instead of _from_chat_id_ in [forwardMessage](https://core.telegram.org/bots/api#forwardmessage)). For this to work, the bot must be an administrator in the channel (and that‘s exactly what Telegram clients don’t support yet — adding bots as administrators coming soon).
+
+
 ###September 18, 2015
 
 - Bots can now download files and media sent by users.
