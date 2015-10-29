@@ -1,3 +1,7 @@
+###October 28, 2015
+
+- Most official clients support adding bots to channel administrators by now.
+
 ###October 8, 2015
 
 - Added initial channel support for bots (no Telegram clients support this at the moment, please wait for updates):
