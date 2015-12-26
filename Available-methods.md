@@ -22,7 +22,7 @@
 ### Constructor
 
 ```php
-$tg = new TelegramBot($token);
+$tg = new telegramBot($token);
 ```
 
 ### getMe - Test your bot
